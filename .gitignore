@@ -1,0 +1,7 @@
+# Dữ liệu C4 và checkpoint (lớn, tạo lại theo README)
+data/
+checkpoints/
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

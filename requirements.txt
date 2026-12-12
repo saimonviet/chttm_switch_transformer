@@ -1,0 +1,8 @@
+torch>=2.1
+transformers
+sentencepiece
+numpy
+matplotlib
+pandas
+streamlit
+plotly
