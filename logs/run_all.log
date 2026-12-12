@@ -1,0 +1,445 @@
+[dense_base] params total=15.6M active/token=15.6M
+[dense_base] step   250 t=    25s  negLogPerp=-7.9239  
+[dense_base] step   500 t=    51s  negLogPerp=-5.6819  
+[dense_base] step   750 t=    76s  negLogPerp=-5.5008  
+[dense_base] step  1000 t=   101s  negLogPerp=-5.4105  
+[dense_base] step  1250 t=   127s  negLogPerp=-5.3408  
+[dense_base] step  1500 t=   152s  negLogPerp=-5.2944  
+[dense_base] step  1750 t=   178s  negLogPerp=-5.2580  
+[dense_base] step  2000 t=   203s  negLogPerp=-5.2286  
+[dense_base] step  2250 t=   228s  negLogPerp=-5.2038  
+[dense_base] step  2500 t=   254s  negLogPerp=-5.1845  
+[dense_base] step  2750 t=   279s  negLogPerp=-5.1685  
+[dense_base] step  3000 t=   305s  negLogPerp=-5.1564  
+[dense_base] step  3250 t=   330s  negLogPerp=-5.1351  
+[dense_base] step  3500 t=   356s  negLogPerp=-5.1208  
+[dense_base] step  3750 t=   381s  negLogPerp=-5.1096  
+[dense_base] step  4000 t=   406s  negLogPerp=-5.0950  
+[dense_base] done: negLogPerp=-5.0950  630 ex/s  mem=1.60GB
+[switch_e2] params total=17.7M active/token=15.6M
+D:\CHTTM\CUOIKY\switch_repro\train.py:112: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  "train_loss": run_loss / max(run_n, 1), "aux": float(aux), **st}
+[switch_e2] step   250 t=    30s  negLogPerp=-7.9207  drop_frac=0.000 load_max_over_mean=1.179
+Traceback (most recent call last):
+  File "D:\CHTTM\CUOIKY\switch_repro\run_experiments.py", line 62, in <module>
+    print(f"skip {name} (\u0111� c� k\u1ebft qu\u1ea3)"); continue
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\OS\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0111' in position 17: character maps to <undefined>
+skip dense_base (đã có kết quả)
+[switch_e2] params total=17.7M active/token=15.6M
+D:\CHTTM\CUOIKY\switch_repro\train.py:114: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  "train_loss": run_loss / max(run_n, 1), "aux": float(aux), **st}
+[switch_e2] step   250 t=    30s  negLogPerp=-7.9207  drop_frac=0.000 load_max_over_mean=1.179
+[switch_e2] step   500 t=    60s  negLogPerp=-5.6615  drop_frac=0.000 load_max_over_mean=1.097
+[switch_e2] step   750 t=    90s  negLogPerp=-5.4859  drop_frac=0.000 load_max_over_mean=1.086
+[switch_e2] step  1000 t=   120s  negLogPerp=-5.3908  drop_frac=0.000 load_max_over_mean=1.181
+[switch_e2] step  1250 t=   150s  negLogPerp=-5.3265  drop_frac=0.000 load_max_over_mean=1.111
+[switch_e2] step  1500 t=   181s  negLogPerp=-5.2798  drop_frac=0.000 load_max_over_mean=1.098
+[switch_e2] step  1750 t=   211s  negLogPerp=-5.2442  drop_frac=0.000 load_max_over_mean=1.058
+[switch_e2] step  2000 t=   241s  negLogPerp=-5.2077  drop_frac=0.000 load_max_over_mean=1.042
+[switch_e2] step  2250 t=   271s  negLogPerp=-5.1856  drop_frac=0.000 load_max_over_mean=1.064
+[switch_e2] step  2500 t=   301s  negLogPerp=-5.1633  drop_frac=0.000 load_max_over_mean=1.055
+[switch_e2] step  2750 t=   332s  negLogPerp=-5.1450  drop_frac=0.000 load_max_over_mean=1.067
+[switch_e2] step  3000 t=   362s  negLogPerp=-5.1255  drop_frac=0.000 load_max_over_mean=1.047
+[switch_e2] step  3250 t=   392s  negLogPerp=-5.1121  drop_frac=0.000 load_max_over_mean=1.092
+[switch_e2] step  3500 t=   422s  negLogPerp=-5.0976  drop_frac=0.000 load_max_over_mean=1.073
+[switch_e2] step  3750 t=   452s  negLogPerp=-5.0847  drop_frac=0.000 load_max_over_mean=1.048
+[switch_e2] step  4000 t=   483s  negLogPerp=-5.0703  drop_frac=0.000 load_max_over_mean=1.059
+[switch_e2] done: negLogPerp=-5.0703  530 ex/s  mem=1.71GB
+[switch_e4] params total=21.9M active/token=15.6M
+[switch_e4] step   250 t=    31s  negLogPerp=-7.9474  drop_frac=0.000 load_max_over_mean=1.196
+[switch_e4] step   500 t=    62s  negLogPerp=-5.6972  drop_frac=0.000 load_max_over_mean=1.279
+[switch_e4] step   750 t=    93s  negLogPerp=-5.5031  drop_frac=0.000 load_max_over_mean=1.280
+[switch_e4] step  1000 t=   124s  negLogPerp=-5.4804  drop_frac=0.000 load_max_over_mean=1.394
+[switch_e4] step  1250 t=   155s  negLogPerp=-5.3385  drop_frac=0.000 load_max_over_mean=1.193
+[switch_e4] step  1500 t=   185s  negLogPerp=-5.2954  drop_frac=0.000 load_max_over_mean=1.326
+[switch_e4] step  1750 t=   216s  negLogPerp=-5.2564  drop_frac=0.000 load_max_over_mean=1.200
+[switch_e4] step  2000 t=   247s  negLogPerp=-5.2244  drop_frac=0.000 load_max_over_mean=1.188
+[switch_e4] step  2250 t=   278s  negLogPerp=-5.2041  drop_frac=0.000 load_max_over_mean=1.296
+[switch_e4] step  2500 t=   309s  negLogPerp=-5.1782  drop_frac=0.000 load_max_over_mean=1.339
+[switch_e4] step  2750 t=   340s  negLogPerp=-5.1615  drop_frac=0.000 load_max_over_mean=1.212
+[switch_e4] step  3000 t=   371s  negLogPerp=-5.1414  drop_frac=0.000 load_max_over_mean=1.167
+[switch_e4] step  3250 t=   401s  negLogPerp=-5.1281  drop_frac=0.000 load_max_over_mean=1.206
+[switch_e4] step  3500 t=   432s  negLogPerp=-5.1144  drop_frac=0.000 load_max_over_mean=1.113
+[switch_e4] step  3750 t=   463s  negLogPerp=-5.0988  drop_frac=0.000 load_max_over_mean=1.188
+[switch_e4] step  4000 t=   494s  negLogPerp=-5.0842  drop_frac=0.000 load_max_over_mean=1.099
+[switch_e4] done: negLogPerp=-5.0842  518 ex/s  mem=1.78GB
+[switch_e8] params total=30.3M active/token=15.6M
+[switch_e8] step   250 t=    32s  negLogPerp=-7.9361  drop_frac=0.003 load_max_over_mean=1.597
+[switch_e8] step   500 t=    64s  negLogPerp=-5.6804  drop_frac=0.033 load_max_over_mean=1.850
+[switch_e8] step   750 t=    97s  negLogPerp=-5.4997  drop_frac=0.007 load_max_over_mean=1.864
+[switch_e8] step  1000 t=   129s  negLogPerp=-5.4031  drop_frac=0.000 load_max_over_mean=1.370
+[switch_e8] step  1250 t=   161s  negLogPerp=-5.3356  drop_frac=0.001 load_max_over_mean=1.580
+[switch_e8] step  1500 t=   193s  negLogPerp=-5.2913  drop_frac=0.000 load_max_over_mean=1.537
+[switch_e8] step  1750 t=   225s  negLogPerp=-5.2537  drop_frac=0.000 load_max_over_mean=1.376
+[switch_e8] step  2000 t=   257s  negLogPerp=-5.2239  drop_frac=0.009 load_max_over_mean=1.536
+[switch_e8] step  2250 t=   290s  negLogPerp=-5.2012  drop_frac=0.000 load_max_over_mean=1.406
+[switch_e8] step  2500 t=   322s  negLogPerp=-5.1798  drop_frac=0.000 load_max_over_mean=1.346
+[switch_e8] step  2750 t=   354s  negLogPerp=-5.1638  drop_frac=0.000 load_max_over_mean=1.405
+[switch_e8] step  3000 t=   386s  negLogPerp=-5.1475  drop_frac=0.000 load_max_over_mean=1.265
+[switch_e8] step  3250 t=   418s  negLogPerp=-5.1311  drop_frac=0.000 load_max_over_mean=1.326
+[switch_e8] step  3500 t=   451s  negLogPerp=-5.1149  drop_frac=0.000 load_max_over_mean=1.430
+[switch_e8] step  3750 t=   483s  negLogPerp=-5.1027  drop_frac=0.000 load_max_over_mean=1.370
+[switch_e8] step  4000 t=   515s  negLogPerp=-5.0895  drop_frac=0.000 load_max_over_mean=1.346
+[switch_e8] done: negLogPerp=-5.0895  497 ex/s  mem=1.90GB
+[switch_e16] params total=47.0M active/token=15.6M
+[switch_e16] step   250 t=    34s  negLogPerp=-7.8967  drop_frac=0.010 load_max_over_mean=1.974
+[switch_e16] step   500 t=    69s  negLogPerp=-5.6801  drop_frac=0.044 load_max_over_mean=2.459
+[switch_e16] step   750 t=   103s  negLogPerp=-5.5093  drop_frac=0.004 load_max_over_mean=2.062
+[switch_e16] step  1000 t=   137s  negLogPerp=-5.4164  drop_frac=0.019 load_max_over_mean=2.092
+[switch_e16] step  1250 t=   172s  negLogPerp=-5.3432  drop_frac=0.007 load_max_over_mean=2.005
+[switch_e16] step  1500 t=   206s  negLogPerp=-5.3000  drop_frac=0.013 load_max_over_mean=2.101
+[switch_e16] step  1750 t=   240s  negLogPerp=-5.2618  drop_frac=0.026 load_max_over_mean=2.256
+[switch_e16] step  2000 t=   274s  negLogPerp=-5.2295  drop_frac=0.000 load_max_over_mean=1.772
+[switch_e16] step  2250 t=   308s  negLogPerp=-5.2062  drop_frac=0.006 load_max_over_mean=1.896
+[switch_e16] step  2500 t=   343s  negLogPerp=-5.1876  drop_frac=0.002 load_max_over_mean=1.769
+[switch_e16] step  2750 t=   377s  negLogPerp=-5.1699  drop_frac=0.007 load_max_over_mean=1.903
+[switch_e16] step  3000 t=   411s  negLogPerp=-5.1502  drop_frac=0.002 load_max_over_mean=1.731
+[switch_e16] step  3250 t=   445s  negLogPerp=-5.1349  drop_frac=0.000 load_max_over_mean=1.648
+[switch_e16] step  3500 t=   480s  negLogPerp=-5.1210  drop_frac=0.000 load_max_over_mean=1.462
+[switch_e16] step  3750 t=   514s  negLogPerp=-5.1070  drop_frac=0.000 load_max_over_mean=1.576
+[switch_e16] step  4000 t=   548s  negLogPerp=-5.0923  drop_frac=0.000 load_max_over_mean=1.704
+[switch_e16] done: negLogPerp=-5.0923  467 ex/s  mem=2.20GB
+[switch_e32] params total=80.6M active/token=15.6M
+skip dense_base (đã có kết quả)
+skip switch_e2 (đã có kết quả)
+skip switch_e4 (đã có kết quả)
+skip switch_e8 (đã có kết quả)
+skip switch_e16 (đã có kết quả)
+[switch_e32] params total=80.6M active/token=15.6M
+D:\CHTTM\CUOIKY\switch_repro\train.py:116: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  "train_loss": run_loss / max(run_n, 1), "aux": float(aux), **st}
+[switch_e32] step   250 t=    39s  negLogPerp=-7.8908  drop_frac=0.048 load_max_over_mean=2.852
+[switch_e32] step   500 t=    78s  negLogPerp=-5.6774  drop_frac=0.059 load_max_over_mean=3.002
+[switch_e32] step   750 t=   117s  negLogPerp=-5.4975  drop_frac=0.054 load_max_over_mean=3.042
+[switch_e32] step  1000 t=   156s  negLogPerp=-5.4122  drop_frac=0.022 load_max_over_mean=2.557
+[switch_e32] step  1250 t=   195s  negLogPerp=-5.3417  drop_frac=0.012 load_max_over_mean=2.378
+[switch_e32] step  1500 t=   234s  negLogPerp=-5.2997  drop_frac=0.013 load_max_over_mean=2.179
+skip dense_base (đã có kết quả)
+skip switch_e2 (đã có kết quả)
+skip switch_e4 (đã có kết quả)
+skip switch_e8 (đã có kết quả)
+skip switch_e16 (đã có kết quả)
+[switch_e32] params total=80.6M active/token=15.6M
+D:\CHTTM\CUOIKY\switch_repro\train.py:116: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  "train_loss": run_loss / max(run_n, 1), "aux": float(aux), **st}
+[switch_e32] step   250 t=    42s  negLogPerp=-7.8908  drop_frac=0.048 load_max_over_mean=2.852
+[switch_e32] step   500 t=    85s  negLogPerp=-5.6774  drop_frac=0.059 load_max_over_mean=3.002
+[switch_e32] step   750 t=   125s  negLogPerp=-5.4990  drop_frac=0.058 load_max_over_mean=3.135
+[switch_e32] step  1000 t=   166s  negLogPerp=-5.4108  drop_frac=0.032 load_max_over_mean=2.792
+[switch_e32] step  1250 t=   212s  negLogPerp=-5.3445  drop_frac=0.032 load_max_over_mean=2.741
+[switch_e32] step  1500 t=   252s  negLogPerp=-5.2990  drop_frac=0.028 load_max_over_mean=2.701
+[switch_e32] step  1750 t=   293s  negLogPerp=-5.2564  drop_frac=0.013 load_max_over_mean=2.325
+[switch_e32] step  2000 t=   334s  negLogPerp=-5.2276  drop_frac=0.006 load_max_over_mean=2.093
+[switch_e32] step  2250 t=   374s  negLogPerp=-5.2115  drop_frac=0.017 load_max_over_mean=2.393
+[switch_e32] step  2500 t=   414s  negLogPerp=-5.1812  drop_frac=0.005 load_max_over_mean=1.982
+[switch_e32] step  2750 t=   455s  negLogPerp=-5.1652  drop_frac=0.009 load_max_over_mean=2.227
+[switch_e32] step  3000 t=   495s  negLogPerp=-5.1491  drop_frac=0.003 load_max_over_mean=1.953
+[switch_e32] step  3250 t=   537s  negLogPerp=-5.1320  drop_frac=0.006 load_max_over_mean=2.136
+[switch_e32] step  3500 t=   580s  negLogPerp=-5.1193  drop_frac=0.003 load_max_over_mean=2.030
+[switch_e32] step  3750 t=   624s  negLogPerp=-5.1063  drop_frac=0.005 load_max_over_mean=2.113
+[switch_e32] step  4000 t=   665s  negLogPerp=-5.0910  drop_frac=0.014 load_max_over_mean=2.369
+[switch_e32] done: negLogPerp=-5.0910  385 ex/s  mem=2.81GB
+[moe_e16_cf2.0] params total=47.0M active/token=17.7M
+[moe_e16_cf2.0] step   250 t=    43s  negLogPerp=-7.8724  drop_frac=0.000 load_max_over_mean=1.766
+[moe_e16_cf2.0] step   500 t=    85s  negLogPerp=-5.6831  drop_frac=0.000 load_max_over_mean=2.034
+[moe_e16_cf2.0] step   750 t=   127s  negLogPerp=-5.4900  drop_frac=0.000 load_max_over_mean=2.087
+[moe_e16_cf2.0] step  1000 t=   168s  negLogPerp=-5.4008  drop_frac=0.000 load_max_over_mean=2.123
+[moe_e16_cf2.0] step  1250 t=   209s  negLogPerp=-5.3387  drop_frac=0.000 load_max_over_mean=2.150
+[moe_e16_cf2.0] step  1500 t=   250s  negLogPerp=-5.2881  drop_frac=0.000 load_max_over_mean=2.116
+[moe_e16_cf2.0] step  1750 t=   291s  negLogPerp=-5.2567  drop_frac=0.000 load_max_over_mean=1.681
+[moe_e16_cf2.0] step  2000 t=   332s  negLogPerp=-5.2210  drop_frac=0.000 load_max_over_mean=1.863
+[moe_e16_cf2.0] step  2250 t=   373s  negLogPerp=-5.2048  drop_frac=0.000 load_max_over_mean=1.850
+[moe_e16_cf2.0] step  2500 t=   414s  negLogPerp=-5.1765  drop_frac=0.000 load_max_over_mean=1.732
+[moe_e16_cf2.0] step  2750 t=   455s  negLogPerp=-5.1613  drop_frac=0.000 load_max_over_mean=1.539
+[moe_e16_cf2.0] step  3000 t=   496s  negLogPerp=-5.1432  drop_frac=0.000 load_max_over_mean=1.578
+[moe_e16_cf2.0] step  3250 t=   537s  negLogPerp=-5.1320  drop_frac=0.000 load_max_over_mean=1.605
+[moe_e16_cf2.0] step  3500 t=   578s  negLogPerp=-5.1149  drop_frac=0.000 load_max_over_mean=1.610
+[moe_e16_cf2.0] step  3750 t=   619s  negLogPerp=-5.1038  drop_frac=0.000 load_max_over_mean=1.464
+[moe_e16_cf2.0] step  4000 t=   660s  negLogPerp=-5.0876  drop_frac=0.000 load_max_over_mean=1.324
+[moe_e16_cf2.0] done: negLogPerp=-5.0876  388 ex/s  mem=2.37GB
+[switch_e16_cf2.0] params total=47.0M active/token=15.6M
+[switch_e16_cf2.0] step   250 t=    37s  negLogPerp=-7.9024  drop_frac=0.004 load_max_over_mean=1.866
+[switch_e16_cf2.0] step   500 t=    74s  negLogPerp=-5.6827  drop_frac=0.037 load_max_over_mean=2.395
+[switch_e16_cf2.0] step   750 t=   111s  negLogPerp=-5.5030  drop_frac=0.033 load_max_over_mean=2.392
+[switch_e16_cf2.0] step  1000 t=   149s  negLogPerp=-5.4057  drop_frac=0.000 load_max_over_mean=1.730
+[switch_e16_cf2.0] step  1250 t=   187s  negLogPerp=-5.3405  drop_frac=0.000 load_max_over_mean=1.620
+[switch_e16_cf2.0] step  1500 t=   223s  negLogPerp=-5.2957  drop_frac=0.024 load_max_over_mean=2.177
+[switch_e16_cf2.0] step  1750 t=   260s  negLogPerp=-5.2584  drop_frac=0.000 load_max_over_mean=1.731
+[switch_e16_cf2.0] step  2000 t=   297s  negLogPerp=-5.2255  drop_frac=0.002 load_max_over_mean=1.786
+[switch_e16_cf2.0] step  2250 t=   333s  negLogPerp=-5.2073  drop_frac=0.001 load_max_over_mean=1.597
+[switch_e16_cf2.0] step  2500 t=   370s  negLogPerp=-5.1829  drop_frac=0.000 load_max_over_mean=1.632
+[switch_e16_cf2.0] step  2750 t=   406s  negLogPerp=-5.1632  drop_frac=0.000 load_max_over_mean=1.501
+[switch_e16_cf2.0] step  3000 t=   443s  negLogPerp=-5.1447  drop_frac=0.000 load_max_over_mean=1.354
+[switch_e16_cf2.0] step  3250 t=   480s  negLogPerp=-5.1305  drop_frac=0.001 load_max_over_mean=1.824
+[switch_e16_cf2.0] step  3500 t=   517s  negLogPerp=-5.1150  drop_frac=0.000 load_max_over_mean=1.556
+[switch_e16_cf2.0] step  3750 t=   553s  negLogPerp=-5.1038  drop_frac=0.000 load_max_over_mean=1.543
+[switch_e16_cf2.0] step  4000 t=   590s  negLogPerp=-5.0895  drop_frac=0.000 load_max_over_mean=1.557
+[switch_e16_cf2.0] done: negLogPerp=-5.0895  434 ex/s  mem=2.24GB
+[moe_e16_cf1.25] params total=47.0M active/token=17.7M
+[moe_e16_cf1.25] step   250 t=    40s  negLogPerp=-7.8957  drop_frac=0.005 load_max_over_mean=2.327
+[moe_e16_cf1.25] step   500 t=    81s  negLogPerp=-5.6696  drop_frac=0.000 load_max_over_mean=2.414
+[moe_e16_cf1.25] step   750 t=   121s  negLogPerp=-5.4870  drop_frac=0.000 load_max_over_mean=1.895
+[moe_e16_cf1.25] step  1000 t=   161s  negLogPerp=-5.3998  drop_frac=0.000 load_max_over_mean=2.029
+[moe_e16_cf1.25] step  1250 t=   201s  negLogPerp=-5.3299  drop_frac=0.000 load_max_over_mean=1.553
+[moe_e16_cf1.25] step  1500 t=   241s  negLogPerp=-5.2837  drop_frac=0.000 load_max_over_mean=1.501
+[moe_e16_cf1.25] step  1750 t=   281s  negLogPerp=-5.2498  drop_frac=0.000 load_max_over_mean=1.457
+[moe_e16_cf1.25] step  2000 t=   321s  negLogPerp=-5.2184  drop_frac=0.000 load_max_over_mean=1.651
+[moe_e16_cf1.25] step  2250 t=   361s  negLogPerp=-5.1985  drop_frac=0.000 load_max_over_mean=1.578
+[moe_e16_cf1.25] step  2500 t=   401s  negLogPerp=-5.1724  drop_frac=0.000 load_max_over_mean=1.422
+[moe_e16_cf1.25] step  2750 t=   441s  negLogPerp=-5.1555  drop_frac=0.000 load_max_over_mean=1.558
+[moe_e16_cf1.25] step  3000 t=   482s  negLogPerp=-5.1376  drop_frac=0.000 load_max_over_mean=1.451
+[moe_e16_cf1.25] step  3250 t=   522s  negLogPerp=-5.1246  drop_frac=0.000 load_max_over_mean=1.403
+[moe_e16_cf1.25] step  3500 t=   563s  negLogPerp=-5.1089  drop_frac=0.000 load_max_over_mean=1.475
+[moe_e16_cf1.25] step  3750 t=   603s  negLogPerp=-5.0980  drop_frac=0.000 load_max_over_mean=1.388
+[moe_e16_cf1.25] step  4000 t=   643s  negLogPerp=-5.0829  drop_frac=0.000 load_max_over_mean=1.464
+[moe_e16_cf1.25] done: negLogPerp=-5.0829  398 ex/s  mem=2.29GB
+[moe_e16_cf1.0] params total=47.0M active/token=17.7M
+[moe_e16_cf1.0] step   250 t=    39s  negLogPerp=-7.9036  drop_frac=0.000 load_max_over_mean=2.012
+[moe_e16_cf1.0] step   500 t=    78s  negLogPerp=-5.6971  drop_frac=0.000 load_max_over_mean=2.638
+[moe_e16_cf1.0] step   750 t=   117s  negLogPerp=-5.4965  drop_frac=0.000 load_max_over_mean=1.882
+[moe_e16_cf1.0] step  1000 t=   156s  negLogPerp=-5.4083  drop_frac=0.000 load_max_over_mean=1.911
+[moe_e16_cf1.0] step  1250 t=   195s  negLogPerp=-5.3371  drop_frac=0.000 load_max_over_mean=1.567
+[moe_e16_cf1.0] step  1500 t=   235s  negLogPerp=-5.2912  drop_frac=0.000 load_max_over_mean=1.654
+[moe_e16_cf1.0] step  1750 t=   274s  negLogPerp=-5.2566  drop_frac=0.000 load_max_over_mean=1.547
+[moe_e16_cf1.0] step  2000 t=   314s  negLogPerp=-5.2252  drop_frac=0.000 load_max_over_mean=1.642
+[moe_e16_cf1.0] step  2250 t=   353s  negLogPerp=-5.2042  drop_frac=0.000 load_max_over_mean=1.539
+[moe_e16_cf1.0] step  2500 t=   392s  negLogPerp=-5.1829  drop_frac=0.000 load_max_over_mean=1.389
+[moe_e16_cf1.0] step  2750 t=   431s  negLogPerp=-5.1655  drop_frac=0.000 load_max_over_mean=1.506
+[moe_e16_cf1.0] step  3000 t=   471s  negLogPerp=-5.1473  drop_frac=0.000 load_max_over_mean=1.458
+[moe_e16_cf1.0] step  3250 t=   510s  negLogPerp=-5.1334  drop_frac=0.000 load_max_over_mean=1.531
+[moe_e16_cf1.0] step  3500 t=   549s  negLogPerp=-5.1209  drop_frac=0.000 load_max_over_mean=1.511
+[moe_e16_cf1.0] step  3750 t=   588s  negLogPerp=-5.1062  drop_frac=0.000 load_max_over_mean=1.491
+[moe_e16_cf1.0] step  4000 t=   626s  negLogPerp=-5.0912  drop_frac=0.000 load_max_over_mean=1.462
+[moe_e16_cf1.0] done: negLogPerp=-5.0912  409 ex/s  mem=2.26GB
+[switch_e16_cf1.0] params total=47.0M active/token=15.6M
+[switch_e16_cf1.0] step   250 t=    35s  negLogPerp=-7.9026  drop_frac=0.002 load_max_over_mean=1.745
+[switch_e16_cf1.0] step   500 t=    76s  negLogPerp=-5.6807  drop_frac=0.070 load_max_over_mean=2.885
+[switch_e16_cf1.0] step   750 t=   112s  negLogPerp=-5.5009  drop_frac=0.051 load_max_over_mean=2.645
+[switch_e16_cf1.0] step  1000 t=   147s  negLogPerp=-5.4047  drop_frac=0.012 load_max_over_mean=1.990
+[switch_e16_cf1.0] step  1250 t=   182s  negLogPerp=-5.3378  drop_frac=0.002 load_max_over_mean=1.744
+[switch_e16_cf1.0] step  1500 t=   218s  negLogPerp=-5.2966  drop_frac=0.006 load_max_over_mean=2.102
+[switch_e16_cf1.0] step  1750 t=   253s  negLogPerp=-5.2592  drop_frac=0.000 load_max_over_mean=1.684
+[switch_e16_cf1.0] step  2000 t=   289s  negLogPerp=-5.2321  drop_frac=0.000 load_max_over_mean=1.616
+[switch_e16_cf1.0] step  2250 t=   323s  negLogPerp=-5.2035  drop_frac=0.000 load_max_over_mean=1.673
+[switch_e16_cf1.0] step  2500 t=   359s  negLogPerp=-5.1843  drop_frac=0.000 load_max_over_mean=1.759
+[switch_e16_cf1.0] step  2750 t=   393s  negLogPerp=-5.1649  drop_frac=0.001 load_max_over_mean=1.851
+[switch_e16_cf1.0] step  3000 t=   428s  negLogPerp=-5.1458  drop_frac=0.000 load_max_over_mean=1.480
+[switch_e16_cf1.0] step  3250 t=   463s  negLogPerp=-5.1311  drop_frac=0.000 load_max_over_mean=1.660
+[switch_e16_cf1.0] step  3500 t=   497s  negLogPerp=-5.1194  drop_frac=0.000 load_max_over_mean=1.408
+[switch_e16_cf1.0] step  3750 t=   532s  negLogPerp=-5.1056  drop_frac=0.001 load_max_over_mean=1.638
+[switch_e16_cf1.0] step  4000 t=   566s  negLogPerp=-5.0916  drop_frac=0.000 load_max_over_mean=1.468
+[switch_e16_cf1.0] done: negLogPerp=-5.0916  452 ex/s  mem=2.19GB
+[dense_large] params total=37.1M active/token=37.1M
+[dense_large] step   250 t=   368s  negLogPerp=-7.4115  
+[dense_large] step   500 t=   423s  negLogPerp=-5.6180  
+[dense_large] step   750 t=   480s  negLogPerp=-5.4618  
+[dense_large] step  1000 t=   535s  negLogPerp=-5.3739  
+[dense_large] step  1250 t=   591s  negLogPerp=-5.3087  
+[dense_large] step  1500 t=   646s  negLogPerp=-5.2613  
+[dense_large] step  1750 t=   702s  negLogPerp=-5.2236  
+[dense_large] step  2000 t=   758s  negLogPerp=-5.1928  
+[dense_large] step  2250 t=   813s  negLogPerp=-5.1720  
+[dense_large] step  2500 t=   868s  negLogPerp=-5.1458  
+[dense_large] step  2750 t=   924s  negLogPerp=-5.1286  
+[dense_large] step  3000 t=   979s  negLogPerp=-5.1113  
+[dense_large] step  3250 t=  1034s  negLogPerp=-5.0998  
+[dense_large] step  3500 t=  1091s  negLogPerp=-5.0836  
+[dense_large] step  3750 t=  1147s  negLogPerp=-5.0727  
+[dense_large] step  4000 t=  1204s  negLogPerp=-5.0604  
+[dense_large] done: negLogPerp=-5.0604  213 ex/s  mem=2.77GB
+[switch_plus_e16_cf1.0] params total=70.9M active/token=21.8M
+[switch_plus_e16_cf1.0] step   250 t=    46s  negLogPerp=-7.6902  drop_frac=0.039 load_max_over_mean=2.472
+[switch_plus_e16_cf1.0] step   500 t=    91s  negLogPerp=-5.6273  drop_frac=0.013 load_max_over_mean=2.177
+[switch_plus_e16_cf1.0] step   750 t=   137s  negLogPerp=-5.4718  drop_frac=0.022 load_max_over_mean=2.354
+[switch_plus_e16_cf1.0] step  1000 t=   182s  negLogPerp=-5.3833  drop_frac=0.010 load_max_over_mean=2.021
+[switch_plus_e16_cf1.0] step  1250 t=   227s  negLogPerp=-5.3178  drop_frac=0.018 load_max_over_mean=2.181
+[switch_plus_e16_cf1.0] step  1500 t=   272s  negLogPerp=-5.2736  drop_frac=0.000 load_max_over_mean=1.766
+[switch_plus_e16_cf1.0] step  1750 t=   317s  negLogPerp=-5.2389  drop_frac=0.002 load_max_over_mean=1.686
+[switch_plus_e16_cf1.0] step  2000 t=   364s  negLogPerp=-5.2072  drop_frac=0.004 load_max_over_mean=1.901
+[switch_plus_e16_cf1.0] step  2250 t=   411s  negLogPerp=-5.1935  drop_frac=0.012 load_max_over_mean=2.129
+[switch_plus_e16_cf1.0] step  2500 t=   458s  negLogPerp=-5.1663  drop_frac=0.000 load_max_over_mean=1.818
+[switch_plus_e16_cf1.0] step  2750 t=   504s  negLogPerp=-5.1486  drop_frac=0.000 load_max_over_mean=1.589
+[switch_plus_e16_cf1.0] step  3000 t=   551s  negLogPerp=-5.1275  drop_frac=0.000 load_max_over_mean=1.574
+[switch_plus_e16_cf1.0] step  3250 t=   597s  negLogPerp=-5.1186  drop_frac=0.000 load_max_over_mean=1.677
+[switch_plus_e16_cf1.0] step  3500 t=   644s  negLogPerp=-5.1004  drop_frac=0.000 load_max_over_mean=1.730
+[switch_plus_e16_cf1.0] step  3750 t=   692s  negLogPerp=-5.0896  drop_frac=0.000 load_max_over_mean=1.531
+[switch_plus_e16_cf1.0] step  4000 t=   739s  negLogPerp=-5.0753  drop_frac=0.000 load_max_over_mean=1.530
+[switch_plus_e16_cf1.0] done: negLogPerp=-5.0753  347 ex/s  mem=2.82GB
+[prec_fp32] params total=47.0M active/token=15.6M
+[prec_fp32] step   250 t=    51s  negLogPerp=-8.0041  drop_frac=0.019 load_max_over_mean=1.961
+[prec_fp32] step   500 t=   103s  negLogPerp=-5.6947  drop_frac=0.021 load_max_over_mean=2.307
+[prec_fp32] step   750 t=   154s  negLogPerp=-5.5147  drop_frac=0.065 load_max_over_mean=2.898
+[prec_fp32] step  1000 t=   205s  negLogPerp=-5.4142  drop_frac=0.013 load_max_over_mean=2.096
+[prec_fp32] step  1250 t=   255s  negLogPerp=-5.3468  drop_frac=0.037 load_max_over_mean=2.306
+[prec_fp32] step  1500 t=   305s  negLogPerp=-5.3017  drop_frac=0.013 load_max_over_mean=2.055
+[prec_fp32] step  1750 t=   356s  negLogPerp=-5.2662  drop_frac=0.000 load_max_over_mean=1.604
+[prec_fp32] step  2000 t=   407s  negLogPerp=-5.2330  drop_frac=0.000 load_max_over_mean=1.677
+[prec_fp32] done: negLogPerp=-5.2330  314 ex/s  mem=2.21GB
+[prec_bf16] params total=47.0M active/token=15.6M
+[prec_bf16] step   250 t=    36s  negLogPerp=-7.9173  drop_frac=0.016 load_max_over_mean=1.998
+[prec_bf16] step   500 t=    72s  negLogPerp=-5.6899  drop_frac=0.030 load_max_over_mean=2.289
+[prec_bf16] step   750 t=   108s  negLogPerp=-5.5036  drop_frac=0.045 load_max_over_mean=2.575
+[prec_bf16] step  1000 t=   144s  negLogPerp=-5.4129  drop_frac=0.010 load_max_over_mean=2.086
+[prec_bf16] step  1250 t=   180s  negLogPerp=-5.3485  drop_frac=0.004 load_max_over_mean=1.906
+[prec_bf16] step  1500 t=   216s  negLogPerp=-5.2996  drop_frac=0.011 load_max_over_mean=2.167
+[prec_bf16] step  1750 t=   252s  negLogPerp=-5.2610  drop_frac=0.002 load_max_over_mean=1.782
+[prec_bf16] step  2000 t=   289s  negLogPerp=-5.2335  drop_frac=0.014 load_max_over_mean=2.208
+[prec_bf16] done: negLogPerp=-5.2335  443 ex/s  mem=2.19GB
+[prec_selective] params total=47.0M active/token=15.6M
+[prec_selective] step   250 t=    36s  negLogPerp=-7.8967  drop_frac=0.010 load_max_over_mean=1.974
+[prec_selective] step   500 t=    72s  negLogPerp=-5.6801  drop_frac=0.044 load_max_over_mean=2.459
+[prec_selective] step   750 t=   108s  negLogPerp=-5.5093  drop_frac=0.004 load_max_over_mean=2.062
+[prec_selective] step  1000 t=   143s  negLogPerp=-5.4164  drop_frac=0.019 load_max_over_mean=2.092
+[prec_selective] step  1250 t=   179s  negLogPerp=-5.3588  drop_frac=0.012 load_max_over_mean=2.086
+[prec_selective] step  1500 t=   215s  negLogPerp=-5.3007  drop_frac=0.022 load_max_over_mean=2.348
+[prec_selective] step  1750 t=   251s  negLogPerp=-5.2629  drop_frac=0.000 load_max_over_mean=1.665
+[prec_selective] step  2000 t=   287s  negLogPerp=-5.2295  drop_frac=0.014 load_max_over_mean=1.997
+[prec_selective] done: negLogPerp=-5.2295  445 ex/s  mem=2.20GB
+[init0.1_seed0] params total=47.0M active/token=15.6M
+[init0.1_seed0] step   250 t=    36s  negLogPerp=-7.8967  drop_frac=0.010 load_max_over_mean=1.974
+[init0.1_seed0] step   500 t=    71s  negLogPerp=-5.6801  drop_frac=0.044 load_max_over_mean=2.463
+[init0.1_seed0] step   750 t=   106s  negLogPerp=-5.5039  drop_frac=0.003 load_max_over_mean=1.997
+[init0.1_seed0] step  1000 t=   141s  negLogPerp=-5.4080  drop_frac=0.004 load_max_over_mean=1.946
+[init0.1_seed0] step  1250 t=   177s  negLogPerp=-5.3454  drop_frac=0.005 load_max_over_mean=1.953
+[init0.1_seed0] step  1500 t=   213s  negLogPerp=-5.2976  drop_frac=0.001 load_max_over_mean=1.811
+[init0.1_seed0] done: negLogPerp=-5.2976  451 ex/s  mem=2.20GB
+[init0.1_seed1] params total=47.0M active/token=15.6M
+[init0.1_seed1] step   250 t=    36s  negLogPerp=-7.9194  drop_frac=0.042 load_max_over_mean=2.533
+[init0.1_seed1] step   500 t=    71s  negLogPerp=-5.6743  drop_frac=0.014 load_max_over_mean=2.209
+[init0.1_seed1] step   750 t=   106s  negLogPerp=-5.4973  drop_frac=0.000 load_max_over_mean=1.797
+[init0.1_seed1] step  1000 t=   142s  negLogPerp=-5.4097  drop_frac=0.001 load_max_over_mean=1.781
+[init0.1_seed1] step  1250 t=   177s  negLogPerp=-5.3386  drop_frac=0.007 load_max_over_mean=1.819
+[init0.1_seed1] step  1500 t=   212s  negLogPerp=-5.2981  drop_frac=0.008 load_max_over_mean=1.963
+[init0.1_seed1] done: negLogPerp=-5.2981  452 ex/s  mem=2.20GB
+[init0.1_seed2] params total=47.0M active/token=15.6M
+[init0.1_seed2] step   250 t=    35s  negLogPerp=-7.9378  drop_frac=0.059 load_max_over_mean=2.815
+[init0.1_seed2] step   500 t=    71s  negLogPerp=-5.6703  drop_frac=0.022 load_max_over_mean=2.168
+[init0.1_seed2] step   750 t=   106s  negLogPerp=-5.4944  drop_frac=0.038 load_max_over_mean=2.437
+[init0.1_seed2] step  1000 t=   141s  negLogPerp=-5.3942  drop_frac=0.007 load_max_over_mean=1.983
+[init0.1_seed2] step  1250 t=   176s  negLogPerp=-5.3351  drop_frac=0.007 load_max_over_mean=1.855
+[init0.1_seed2] step  1500 t=   212s  negLogPerp=-5.2911  drop_frac=0.013 load_max_over_mean=2.120
+[init0.1_seed2] done: negLogPerp=-5.2911  454 ex/s  mem=2.20GB
+[init1.0_seed0] params total=47.0M active/token=15.6M
+[init1.0_seed0] step   250 t=    35s  negLogPerp=-6.6012  drop_frac=0.003 load_max_over_mean=1.784
+[init1.0_seed0] step   500 t=    70s  negLogPerp=-5.5999  drop_frac=0.007 load_max_over_mean=1.895
+[init1.0_seed0] step   750 t=   106s  negLogPerp=-5.4745  drop_frac=0.011 load_max_over_mean=1.805
+[init1.0_seed0] step  1000 t=   141s  negLogPerp=-5.4192  drop_frac=0.000 load_max_over_mean=1.594
+[init1.0_seed0] step  1250 t=   176s  negLogPerp=-5.3751  drop_frac=0.008 load_max_over_mean=1.823
+[init1.0_seed0] step  1500 t=   211s  negLogPerp=-5.3447  drop_frac=0.000 load_max_over_mean=1.454
+[init1.0_seed0] done: negLogPerp=-5.3447  454 ex/s  mem=2.20GB
+[init1.0_seed1] params total=47.0M active/token=15.6M
+[init1.0_seed1] step   250 t=    36s  negLogPerp=-6.5433  drop_frac=0.015 load_max_over_mean=2.045
+[init1.0_seed1] step   500 t=    72s  negLogPerp=-5.5889  drop_frac=0.000 load_max_over_mean=1.815
+[init1.0_seed1] step   750 t=   109s  negLogPerp=-5.4752  drop_frac=0.007 load_max_over_mean=2.047
+[init1.0_seed1] step  1000 t=   145s  negLogPerp=-5.4139  drop_frac=0.001 load_max_over_mean=1.840
+[init1.0_seed1] step  1250 t=   181s  negLogPerp=-5.3717  drop_frac=0.001 load_max_over_mean=1.638
+[init1.0_seed1] step  1500 t=   217s  negLogPerp=-5.3386  drop_frac=0.000 load_max_over_mean=1.557
+[init1.0_seed1] done: negLogPerp=-5.3386  443 ex/s  mem=2.20GB
+[init1.0_seed2] params total=47.0M active/token=15.6M
+[init1.0_seed2] step   250 t=    36s  negLogPerp=-6.5780  drop_frac=0.006 load_max_over_mean=1.943
+[init1.0_seed2] step   500 t=    71s  negLogPerp=-5.5830  drop_frac=0.025 load_max_over_mean=2.216
+[init1.0_seed2] step   750 t=   107s  negLogPerp=-5.4659  drop_frac=0.011 load_max_over_mean=2.101
+[init1.0_seed2] step  1000 t=   143s  negLogPerp=-5.4121  drop_frac=0.011 load_max_over_mean=1.853
+[init1.0_seed2] step  1250 t=   179s  negLogPerp=-5.3693  drop_frac=0.000 load_max_over_mean=1.377
+[init1.0_seed2] step  1500 t=   215s  negLogPerp=-5.3374  drop_frac=0.000 load_max_over_mean=1.568
+[init1.0_seed2] done: negLogPerp=-5.3374  447 ex/s  mem=2.20GB
+[router_argmax] params total=47.0M active/token=15.6M
+[router_argmax] step   250 t=    35s  negLogPerp=-7.9221  drop_frac=0.007 load_max_over_mean=1.805
+[router_argmax] step   500 t=    71s  negLogPerp=-5.6800  drop_frac=0.002 load_max_over_mean=1.899
+[router_argmax] step   750 t=   106s  negLogPerp=-5.4988  drop_frac=0.013 load_max_over_mean=2.118
+[router_argmax] step  1000 t=   142s  negLogPerp=-5.4095  drop_frac=0.008 load_max_over_mean=2.030
+[router_argmax] step  1250 t=   177s  negLogPerp=-5.3435  drop_frac=0.000 load_max_over_mean=1.749
+[router_argmax] step  1500 t=   213s  negLogPerp=-5.2985  drop_frac=0.008 load_max_over_mean=1.971
+[router_argmax] step  1750 t=   249s  negLogPerp=-5.2609  drop_frac=0.009 load_max_over_mean=1.938
+[router_argmax] step  2000 t=   284s  negLogPerp=-5.2293  drop_frac=0.000 load_max_over_mean=1.647
+[router_argmax] done: negLogPerp=-5.2293  450 ex/s  mem=2.18GB
+[router_sample] params total=47.0M active/token=15.6M
+[router_sample] step   250 t=    37s  negLogPerp=-7.9454  drop_frac=0.117 load_max_over_mean=3.237
+[router_sample] step   500 t=    73s  negLogPerp=-5.7005  drop_frac=0.146 load_max_over_mean=3.630
+[router_sample] step   750 t=   109s  negLogPerp=-5.5116  drop_frac=0.207 load_max_over_mean=4.180
+[router_sample] step  1000 t=   145s  negLogPerp=-5.4241  drop_frac=0.140 load_max_over_mean=3.364
+[router_sample] step  1250 t=   181s  negLogPerp=-5.3540  drop_frac=0.133 load_max_over_mean=3.299
+[router_sample] step  1500 t=   216s  negLogPerp=-5.3109  drop_frac=0.121 load_max_over_mean=3.368
+[router_sample] step  1750 t=   252s  negLogPerp=-5.2688  drop_frac=0.135 load_max_over_mean=3.431
+[router_sample] step  2000 t=   288s  negLogPerp=-5.2400  drop_frac=0.162 load_max_over_mean=3.768
+[router_sample] done: negLogPerp=-5.2400  444 ex/s  mem=2.18GB
+[router_input_dropout] params total=47.0M active/token=15.6M
+[router_input_dropout] step   250 t=    36s  negLogPerp=-7.9300  drop_frac=0.010 load_max_over_mean=1.935
+[router_input_dropout] step   500 t=    72s  negLogPerp=-5.6758  drop_frac=0.027 load_max_over_mean=2.397
+[router_input_dropout] step   750 t=   107s  negLogPerp=-5.5028  drop_frac=0.064 load_max_over_mean=2.790
+[router_input_dropout] step  1000 t=   144s  negLogPerp=-5.4140  drop_frac=0.005 load_max_over_mean=2.028
+[router_input_dropout] step  1250 t=   180s  negLogPerp=-5.3397  drop_frac=0.011 load_max_over_mean=2.136
+[router_input_dropout] step  1500 t=   216s  negLogPerp=-5.2960  drop_frac=0.031 load_max_over_mean=2.396
+[router_input_dropout] step  1750 t=   251s  negLogPerp=-5.2578  drop_frac=0.036 load_max_over_mean=2.134
+[router_input_dropout] step  2000 t=   287s  negLogPerp=-5.2264  drop_frac=0.008 load_max_over_mean=1.941
+[router_input_dropout] done: negLogPerp=-5.2264  446 ex/s  mem=2.19GB
+[router_jitter] params total=47.0M active/token=15.6M
+[router_jitter] step   250 t=    35s  negLogPerp=-7.8967  drop_frac=0.010 load_max_over_mean=1.974
+[router_jitter] step   500 t=    71s  negLogPerp=-5.6801  drop_frac=0.044 load_max_over_mean=2.463
+[router_jitter] step   750 t=   106s  negLogPerp=-5.5086  drop_frac=0.029 load_max_over_mean=2.398
+[router_jitter] step  1000 t=   141s  negLogPerp=-5.4109  drop_frac=0.015 load_max_over_mean=2.009
+[router_jitter] step  1250 t=   176s  negLogPerp=-5.3445  drop_frac=0.010 load_max_over_mean=2.073
+[router_jitter] step  1500 t=   211s  negLogPerp=-5.3001  drop_frac=0.000 load_max_over_mean=1.691
+[router_jitter] step  1750 t=   247s  negLogPerp=-5.2610  drop_frac=0.000 load_max_over_mean=1.593
+[router_jitter] step  2000 t=   282s  negLogPerp=-5.2315  drop_frac=0.008 load_max_over_mean=1.924
+[router_jitter] done: negLogPerp=-5.2315  454 ex/s  mem=2.20GB
+[dense_long] params total=15.6M active/token=15.6M
+[dense_long] step   500 t=    52s  negLogPerp=-5.6819  
+[dense_long] step  1000 t=   105s  negLogPerp=-5.4094  
+[dense_long] step  1500 t=   157s  negLogPerp=-5.2964  
+[dense_long] step  2000 t=   209s  negLogPerp=-5.2297  
+[dense_long] step  2500 t=   261s  negLogPerp=-5.1844  
+[dense_long] step  3000 t=   313s  negLogPerp=-5.1489  
+[dense_long] step  3500 t=   366s  negLogPerp=-5.1201  
+[dense_long] step  4000 t=   418s  negLogPerp=-5.0949  
+[dense_long] step  4500 t=   470s  negLogPerp=-5.0755  
+[dense_long] step  5000 t=   522s  negLogPerp=-5.0543  
+[dense_long] step  5500 t=   574s  negLogPerp=-5.0378  
+[dense_long] step  6000 t=   626s  negLogPerp=-5.0208  
+[dense_long] step  6500 t=   678s  negLogPerp=-5.0035  
+[dense_long] step  7000 t=   730s  negLogPerp=-4.9880  
+[dense_long] step  7500 t=   782s  negLogPerp=-4.9839  
+[dense_long] step  8000 t=   834s  negLogPerp=-4.9667  
+[dense_long] step  8500 t=   887s  negLogPerp=-4.9546  
+[dense_long] step  9000 t=   939s  negLogPerp=-4.9439  
+[dense_long] step  9500 t=   991s  negLogPerp=-4.9339  
+[dense_long] step 10000 t=  1043s  negLogPerp=-4.9243  
+[dense_long] step 10500 t=  1095s  negLogPerp=-4.9168  
+[dense_long] step 11000 t=  1147s  negLogPerp=-4.9063  
+[dense_long] step 11500 t=  1199s  negLogPerp=-4.8972  
+[dense_long] step 12000 t=  1251s  negLogPerp=-4.8891  
+[dense_long] done: negLogPerp=-4.8891  614 ex/s  mem=1.60GB
+[switch_e8_long] params total=30.3M active/token=15.6M
+[switch_e8_long] step   500 t=    65s  negLogPerp=-5.6804  drop_frac=0.033 load_max_over_mean=1.850
+[switch_e8_long] step  1000 t=   130s  negLogPerp=-5.4031  drop_frac=0.000 load_max_over_mean=1.370
+[switch_e8_long] step  1500 t=   195s  negLogPerp=-5.2912  drop_frac=0.000 load_max_over_mean=1.539
+[switch_e8_long] step  2000 t=   261s  negLogPerp=-5.2241  drop_frac=0.000 load_max_over_mean=1.503
+[switch_e8_long] step  2500 t=   327s  negLogPerp=-5.1797  drop_frac=0.000 load_max_over_mean=1.373
+[switch_e8_long] step  3000 t=   394s  negLogPerp=-5.1479  drop_frac=0.000 load_max_over_mean=1.273
+[switch_e8_long] step  3500 t=   460s  negLogPerp=-5.1154  drop_frac=0.000 load_max_over_mean=1.438
+[switch_e8_long] step  4000 t=   527s  negLogPerp=-5.0897  drop_frac=0.000 load_max_over_mean=1.362
+[switch_e8_long] step  4500 t=   593s  negLogPerp=-5.0721  drop_frac=0.000 load_max_over_mean=1.377
+[switch_e8_long] step  5000 t=   660s  negLogPerp=-5.0514  drop_frac=0.000 load_max_over_mean=1.235
+[switch_e8_long] step  5500 t=   726s  negLogPerp=-5.0357  drop_frac=0.000 load_max_over_mean=1.398
+[switch_e8_long] step  6000 t=   792s  negLogPerp=-5.0187  drop_frac=0.000 load_max_over_mean=1.363
+[switch_e8_long] step  6500 t=   858s  negLogPerp=-5.0028  drop_frac=0.000 load_max_over_mean=1.393
+[switch_e8_long] step  7000 t=   925s  negLogPerp=-4.9859  drop_frac=0.000 load_max_over_mean=1.192
+[switch_e8_long] step  7500 t=   991s  negLogPerp=-4.9771  drop_frac=0.000 load_max_over_mean=1.257
+[switch_e8_long] step  8000 t=  1057s  negLogPerp=-4.9615  drop_frac=0.000 load_max_over_mean=1.248
+[switch_e8_long] step  8500 t=  1123s  negLogPerp=-4.9500  drop_frac=0.000 load_max_over_mean=1.242
+[switch_e8_long] step  9000 t=  1189s  negLogPerp=-4.9367  drop_frac=0.000 load_max_over_mean=1.270
+[switch_e8_long] step  9500 t=  1255s  negLogPerp=-4.9224  drop_frac=0.000 load_max_over_mean=1.258
+[switch_e8_long] step 10000 t=  1321s  negLogPerp=-4.8981  drop_frac=0.000 load_max_over_mean=1.168
+[switch_e8_long] step 10500 t=  1386s  negLogPerp=-4.8650  drop_frac=0.000 load_max_over_mean=1.310
+[switch_e8_long] step 11000 t=  1452s  negLogPerp=-4.8056  drop_frac=0.000 load_max_over_mean=1.224
+[switch_e8_long] step 11500 t=  1517s  negLogPerp=-4.7406  drop_frac=0.000 load_max_over_mean=1.315
+[switch_e8_long] step 12000 t=  1583s  negLogPerp=-4.6834  drop_frac=0.000 load_max_over_mean=1.280
+[switch_e8_long] done: negLogPerp=-4.6834  485 ex/s  mem=1.90GB

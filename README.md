@@ -17,15 +17,6 @@
 Cài đặt PyTorch tự viết (không dùng code của tác giả) cho Switch Transformer và
 bản thu nhỏ của các thí nghiệm chính, chạy được trên **một GPU laptop 4 GB**.
 
-## Cấu trúc và phân công
-
-| Thư mục | Nội dung | Phụ trách |
-|---|---|---|
-| [`1_mo_hinh_du_lieu/`](1_mo_hinh_du_lieu) | Chuẩn bị dữ liệu C4, span corruption, mô hình T5 + lớp Switch/MoE (`prepare_data.py`, `data.py`, `model.py`) | Nguyễn Thị Mỹ Lệ |
-| [`2_huan_luyen/`](2_huan_luyen) | Vòng huấn luyện, 28 run thực nghiệm và kết quả (`train.py`, `run_experiments.py`, `results/`) | Huỳnh Thị Thanh Nhàn |
-| [`3_phan_tich_demo/`](3_phan_tich_demo) | Biểu đồ, bảng so sánh với bài báo, notebook, demo định tuyến (`analyze.py`, `01_tai_lap.ipynb`, `demo_router.py`, `demo_app.py`) | Phan Thanh Việt |
-
-`data/` (dữ liệu đã tokenize) và `checkpoints/` (trọng số) nằm ở gốc repo, không đưa lên git.
 
 ## Chạy lại
 
@@ -38,21 +29,16 @@ pip install -r requirements.txt   # PyTorch nên cài bản CUDA theo hướng d
 mkdir -p data/raw && cd data/raw
 curl -LO https://huggingface.co/datasets/allenai/c4/resolve/main/en/c4-train.00000-of-01024.json.gz
 curl -LO https://huggingface.co/datasets/allenai/c4/resolve/main/en/c4-validation.00000-of-00008.json.gz
-cd ../.. && python 1_mo_hinh_du_lieu/prepare_data.py
+cd ../.. && python prepare_data.py
 
 # 2. Thí nghiệm (~4.5 giờ trên RTX 3050 Ti 4GB với --steps 4000, 28 run)
-python 2_huan_luyen/run_experiments.py --groups all --steps 4000
+python run_experiments.py --groups all --steps 4000
 
-# 3. Bảng và biểu đồ
-python 3_phan_tich_demo/analyze.py
-
-# 4. Demo: huấn luyện và lưu checkpoint Switch-8 (~9 phút), rồi xem token đi chuyên gia nào
-python 2_huan_luyen/train.py --name demo_switch8 --experts 8 --steps 4000 --save_ckpt --out_dir 3_phan_tich_demo/results_demo
-python 3_phan_tich_demo/demo_router.py "The stock market fell sharply after the bank raised interest rates."
-streamlit run 3_phan_tich_demo/demo_app.py
+# 3. Huấn luyện một cấu hình đơn lẻ và lưu checkpoint (tuỳ chọn)
+python train.py --name demo_switch8 --experts 8 --steps 4000 --save_ckpt
 ```
 
-Yêu cầu: Python 3.10+, PyTorch 2.x có CUDA (GPU hỗ trợ bfloat16 — Ampere trở lên), `transformers` (chỉ để lấy tokenizer), numpy, matplotlib; demo cần thêm streamlit, plotly.
+Yêu cầu: Python 3.10+, PyTorch 2.x có CUDA (GPU hỗ trợ bfloat16 — Ampere trở lên), `transformers` (chỉ để lấy tokenizer), `sentencepiece`, `numpy`.
 
 ## Thiết lập so với bài báo
 
@@ -70,5 +56,4 @@ Yêu cầu: Python 3.10+, PyTorch 2.x có CUDA (GPU hỗ trợ bfloat16 — Ampe
 
 ## Kết quả
 
-Xem **`3_phan_tich_demo/01_tai_lap.ipynb`** (kết quả, so sánh với bài báo và diễn giải khác biệt — mục 5–6),
-`3_phan_tich_demo/summary.md` (bảng tự sinh, đặt số liệu bài báo cạnh kết quả tái lập) và `3_phan_tich_demo/figures/` (biểu đồ).
+Kết quả của 28 run thực nghiệm được lưu dưới dạng JSON trong thư mục [`results/`](results) (và log chạy tại [`logs/`](logs)).

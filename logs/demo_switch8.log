@@ -1,0 +1,19 @@
+[demo_switch8] params total=30.3M active/token=15.6M
+[demo_switch8] step   250 t=    31s  negLogPerp=-7.9361  drop_frac=0.003 load_max_over_mean=1.597
+[demo_switch8] step   500 t=    63s  negLogPerp=-5.6804  drop_frac=0.033 load_max_over_mean=1.850
+[demo_switch8] step   750 t=    95s  negLogPerp=-5.5006  drop_frac=0.012 load_max_over_mean=1.746
+[demo_switch8] step  1000 t=   126s  negLogPerp=-5.4075  drop_frac=0.000 load_max_over_mean=1.642
+[demo_switch8] step  1250 t=   159s  negLogPerp=-5.3356  drop_frac=0.008 load_max_over_mean=1.614
+[demo_switch8] step  1500 t=   193s  negLogPerp=-5.2955  drop_frac=0.000 load_max_over_mean=1.555
+[demo_switch8] step  1750 t=   225s  negLogPerp=-5.2572  drop_frac=0.003 load_max_over_mean=1.531
+[demo_switch8] step  2000 t=   258s  negLogPerp=-5.2246  drop_frac=0.000 load_max_over_mean=1.285
+[demo_switch8] step  2250 t=   290s  negLogPerp=-5.2028  drop_frac=0.000 load_max_over_mean=1.582
+[demo_switch8] step  2500 t=   323s  negLogPerp=-5.1795  drop_frac=0.000 load_max_over_mean=1.389
+[demo_switch8] step  2750 t=   357s  negLogPerp=-5.1635  drop_frac=0.000 load_max_over_mean=1.501
+[demo_switch8] step  3000 t=   390s  negLogPerp=-5.1484  drop_frac=0.000 load_max_over_mean=1.296
+[demo_switch8] step  3250 t=   423s  negLogPerp=-5.1320  drop_frac=0.000 load_max_over_mean=1.314
+[demo_switch8] step  3500 t=   455s  negLogPerp=-5.1180  drop_frac=0.000 load_max_over_mean=1.465
+[demo_switch8] step  3750 t=   487s  negLogPerp=-5.1057  drop_frac=0.000 load_max_over_mean=1.425
+[demo_switch8] step  4000 t=   520s  negLogPerp=-5.0902  drop_frac=0.000 load_max_over_mean=1.392
+[demo_switch8] saved checkpoint -> d:\CHTTM\CUOIKY\switch_repro\checkpoints\demo_switch8.pt
+[demo_switch8] done: negLogPerp=-5.0902  492 ex/s  mem=1.90GB
