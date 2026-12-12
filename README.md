@@ -1,4 +1,4 @@
-# Tái lập thực nghiệm: Switch Transformers (Fedus, Zoph & Shazeer, JMLR 2022, arXiv:2101.03961)
+# Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity (Fedus, Zoph & Shazeer, JMLR 2022, arXiv:2101.03961)
 
 | | |
 |---|---|
