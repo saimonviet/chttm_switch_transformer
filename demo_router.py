@@ -2,7 +2,7 @@
 
 Cách dùng:
     # 1. Huấn luyện và lưu trọng số (một lần, ~10 phút trên RTX 3050 Ti)
-    python 2_huan_luyen/train.py --name demo_switch8 --experts 8 --steps 4000 --save_ckpt --out_dir 3_phan_tich_demo/results_demo
+    python train.py --name demo_switch8 --experts 8 --steps 4000 --save_ckpt --out_dir results_demo
 
     # 2. Xem định tuyến của một câu bất kỳ (encoder)
     python demo_router.py "The stock market fell sharply after the bank raised interest rates."
@@ -13,19 +13,45 @@ Cách dùng:
 Router của Switch chọn chuyên gia có xác suất cao nhất (top-1): i = argmax_i p_i(x).
 Token vượt quá expert capacity bị "drop" (chỉ đi qua kết nối residual), đánh dấu bằng ✗.
 """
-import argparse, math, os, sys
+import argparse, glob, math, os, sys
 from collections import Counter, defaultdict
 
 import numpy as np
+import sentencepiece as spm
 import torch
 import torch.nn.functional as F
-from transformers import AutoTokenizer
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(ROOT, "1_mo_hinh_du_lieu"))   # model.py
 
 from model import Config, SwitchT5, SparseFFN
+
+
+class _SPTokenizer:
+    """Wrapper nhẹ quanh SentencePiece cho T5, tránh import transformers gây crash trong Streamlit."""
+
+    def __init__(self, model_file):
+        self.sp = spm.SentencePieceProcessor(model_file=model_file)
+        self.n = self.sp.get_piece_size()
+
+    def __call__(self, text, return_tensors=None):
+        ids = self.sp.encode(text) + [self.sp.eos_id()]
+        t = torch.tensor([ids], dtype=torch.long) if return_tensors == "pt" else ids
+        return type("Enc", (), {"input_ids": t})()
+
+    def convert_ids_to_tokens(self, ids):
+        def one(i):
+            i = int(i)
+            return self.sp.id_to_piece(i) if i < self.n else f"<extra_id_{32099 - i}>"
+        return one(ids) if isinstance(ids, (int, np.integer)) else [one(i) for i in ids]
+
+
+def load_t5_tokenizer():
+    hf_home = os.environ.get("HF_HOME", os.path.join(os.path.expanduser("~"), ".cache", "huggingface"))
+    hits = glob.glob(os.path.join(hf_home, "hub", "models--google-t5--t5-small", "snapshots", "*", "spiece.model"))
+    if hits:
+        return _SPTokenizer(hits[0])
+    from transformers.models.auto.tokenization_auto import AutoTokenizer
+    return AutoTokenizer.from_pretrained("google-t5/t5-small")
+
+HERE = os.path.dirname(os.path.abspath(__file__))
 COLORS = [196, 33, 40, 214, 129, 45, 202, 99, 160, 27, 34, 220, 93, 51, 208, 63]
 
 
@@ -83,7 +109,7 @@ def route(text, model, tok, rec, device, context=63):
     ids = tok(text, return_tensors="pt").input_ids.to(device)
     L = ids.shape[1]
     if context > 0:
-        data = np.memmap(os.path.join(ROOT, "data", "val.bin"), dtype=np.uint16, mode="r")
+        data = np.memmap(os.path.join(HERE, "data", "val.bin"), dtype=np.uint16, mode="r")
         starts = np.random.default_rng(1).integers(0, len(data) - L, size=context)
         ctx = torch.from_numpy(np.stack([data[s:s + L] for s in starts]).astype(np.int64)).to(device)
         batch = torch.cat([ctx, ids], 0)   # câu demo ở cuối batch: xếp hàng sau cùng (trường hợp xấu nhất)
@@ -126,7 +152,7 @@ def show_sentence(text, model, tok, rec, device, use_color, context=63):
 def corpus_counts(model, rec, device, n_seq=256, seq_len=128):
     """Chạy encoder trên văn bản C4 validation (không che). Trả về (total, per):
     total[token] = số lần xuất hiện, per[lớp][chuyên gia][token] = số lần token được gửi tới chuyên gia đó."""
-    path = os.path.join(ROOT, "data", "val.bin")
+    path = os.path.join(HERE, "data", "val.bin")
     data = np.memmap(path, dtype=np.uint16, mode="r")
     rng = np.random.default_rng(0)
     E = model.cfg.num_experts
@@ -168,7 +194,7 @@ def corpus_stats(model, tok, rec, device, n_seq, seq_len, use_color, top=8, min_
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("text", nargs="*", help="câu cần xem định tuyến; bỏ trống để nhập liên tục")
-    ap.add_argument("--ckpt", default=os.path.join(ROOT, "checkpoints", "demo_switch8.pt"))
+    ap.add_argument("--ckpt", default=os.path.join(HERE, "checkpoints", "demo_switch8_24k.pt"))
     ap.add_argument("--stats", action="store_true", help="thống kê chuyên gia trên tập validation C4")
     ap.add_argument("--n_seq", type=int, default=256)
     ap.add_argument("--seq_len", type=int, default=128)
@@ -183,7 +209,7 @@ def main():
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model = load_model(a.ckpt, device)
-    tok = AutoTokenizer.from_pretrained("google-t5/t5-small")
+    tok = load_t5_tokenizer()
     rec = RouteRecorder(model)
     use_color = not a.no_color
 

@@ -1,21 +1,18 @@
-"""Huấn luyện một cấu hình (dense / Switch / MoE) và ghi log ra 2_huan_luyen/results/<name>.json.
+"""Huấn luyện một cấu hình (dense / Switch / MoE) và ghi log ra results/<name>.json.
 
 Chất lượng được đo bằng negative log perplexity (nats, càng cao càng tốt) trên
 một tập validation C4 cố định, như các bảng trong bài báo.
 
-Thêm --save_ckpt để lưu trọng số cuối vào <gốc repo>/checkpoints/<name>.pt (dùng cho demo).
+Thêm --save_ckpt để lưu trọng số cuối vào checkpoints/<name>.pt (dùng cho demo).
 """
-import argparse, json, math, os, sys, time
+import argparse, json, math, os, time
 from dataclasses import asdict
 
 import torch
-
-HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(ROOT, "1_mo_hinh_du_lieu"))   # model.py, data.py
-
 from model import Config, SwitchT5
 from data import SpanCorruption, CausalLM
+
+HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def get_args(argv=None):
@@ -50,7 +47,7 @@ def get_args(argv=None):
     ap.add_argument("--out_dir", default=os.path.join(HERE, "results"))
     ap.add_argument("--save_ckpt", action="store_true",
                     help="lưu trọng số cuối vào --ckpt_dir/<name>.pt")
-    ap.add_argument("--ckpt_dir", default=os.path.join(ROOT, "checkpoints"))
+    ap.add_argument("--ckpt_dir", default=os.path.join(HERE, "checkpoints"))
     return ap.parse_args(argv)
 
 
@@ -87,8 +84,8 @@ def main(argv=None):
     pc = model.param_counts()
 
     DS = CausalLM if a.arch == "lm" else SpanCorruption
-    train = DS(os.path.join(ROOT, "data", "train.bin"), a.inputs_len, seed=1000 + a.seed)
-    val = DS(os.path.join(ROOT, "data", "val.bin"), a.inputs_len, seed=12345)
+    train = DS(os.path.join(HERE, "data", "train.bin"), a.inputs_len, seed=1000 + a.seed)
+    val = DS(os.path.join(HERE, "data", "val.bin"), a.inputs_len, seed=12345)
     eval_set = [val.batch(a.batch, dev) for _ in range(a.eval_batches)]
 
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr, betas=(0.9, 0.98), weight_decay=0.0)
