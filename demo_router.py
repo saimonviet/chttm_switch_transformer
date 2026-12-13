@@ -112,12 +112,12 @@ def route(text, model, tok, rec, device, context=63):
         data = np.memmap(os.path.join(HERE, "data", "val.bin"), dtype=np.uint16, mode="r")
         starts = np.random.default_rng(1).integers(0, len(data) - L, size=context)
         ctx = torch.from_numpy(np.stack([data[s:s + L] for s in starts]).astype(np.int64)).to(device)
-        batch = torch.cat([ctx, ids], 0)   # câu demo ở cuối batch: xếp hàng sau cùng (trường hợp xấu nhất)
+        batch = torch.cat([ids, ctx], 0)   # đặt câu demo ở đầu batch để không bị drop do các câu khác chiếm chỗ
     else:
         batch = ids
     model._encode(batch)
     for name in rec.layers:                # chỉ giữ phần ứng với câu demo
-        rec.records[name] = tuple(v[-L:] for v in rec.records[name])
+        rec.records[name] = tuple(v[:L] for v in rec.records[name])
     return tok.convert_ids_to_tokens(ids[0]), batch.shape[0]
 
 
