@@ -1,0 +1,65 @@
+{
+ "name": "demo_dense",
+ "group": "misc",
+ "args": {
+  "name": "demo_dense",
+  "group": "misc",
+  "d_model": 256,
+  "n_heads": 4,
+  "d_ff": 1024,
+  "layers": 4,
+  "arch": "encdec",
+  "experts": 0,
+  "top_k": 1,
+  "capacity": 1.25,
+  "router_mode": "jitter",
+  "aux_coef": 0.01,
+  "init_scale": 0.1,
+  "emb_std": 0.0,
+  "dropout": 0.0,
+  "expert_dropout": 0.0,
+  "precision": "selective",
+  "steps": 600,
+  "batch": 64,
+  "inputs_len": 128,
+  "lr": 0.001,
+  "warmup": 400,
+  "eval_every": 200,
+  "eval_batches": 10,
+  "seed": 0,
+  "out_dir": "results_demo"
+ },
+ "params": {
+  "total": 15570688,
+  "active_per_token": 15570688
+ },
+ "tokens_per_batch_inputs": 8192,
+ "curve": [
+  {
+   "step": 200,
+   "time_s": 20.27935791015625,
+   "neg_log_perp": -8.381675338745117,
+   "train_loss": 9.175591230392456,
+   "aux": 0.0
+  },
+  {
+   "step": 400,
+   "time_s": 40.229743003845215,
+   "neg_log_perp": -6.1185447692871096,
+   "train_loss": 7.189293742179871,
+   "aux": 0.0
+  },
+  {
+   "step": 600,
+   "time_s": 60.17520475387573,
+   "neg_log_perp": -5.561735916137695,
+   "train_loss": 5.717722475528717,
+   "aux": 0.0
+  }
+ ],
+ "diverged": false,
+ "final_neg_log_perp": -5.561735916137695,
+ "train_time_s": 60.17520475387573,
+ "examples_per_s": 638.1365905950948,
+ "peak_mem_gb": 1.602115072
+}
