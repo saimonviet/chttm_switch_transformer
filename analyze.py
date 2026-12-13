@@ -1,4 +1,4 @@
-"""Tổng hợp kết quả: đọc 2_huan_luyen/results/*.json, vẽ biểu đồ (figures/) và sinh bảng so sánh với bài báo (summary.md)."""
+"""Tổng hợp kết quả: đọc results/*.json, vẽ biểu đồ (figures/) và sinh bảng so sánh với bài báo (summary.md)."""
 import glob, json, os
 import numpy as np
 import matplotlib
@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RES = os.path.join(os.path.dirname(HERE), "2_huan_luyen", "results")
+RES = os.path.join(HERE, "results")
 FIG = os.path.join(HERE, "figures")
 os.makedirs(FIG, exist_ok=True)
 
